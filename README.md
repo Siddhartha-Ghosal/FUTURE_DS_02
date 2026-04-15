@@ -6,7 +6,6 @@ churn patterns and retention opportunities.
 
 ## 🛠️ Tools Used
 - Microsoft Excel (Data Cleaning & Pivot Tables)
-- Power BI (Interactive Dashboard)
 
 ## 📁 Dataset
 Telco Customer Churn Dataset — Kaggle
@@ -25,7 +24,6 @@ Telco Customer Churn Dataset — Kaggle
 4. Loyalty offers for senior citizens
 
 ## Dashboard Preview
-<img width="604" height="812" alt="Screenshot 2023-11-01 201225" src="https://github.com/user-attachments/assets/548ad2bf-9c85-47a9-81fe-d83e5c22093f" />
-
+![Dashboard Preview](Churn_Dashboard.png)
 ## 👤 Author
 Siddhartha Ghosal
